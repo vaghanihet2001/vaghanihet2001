@@ -1,8 +1,6 @@
 <h1 align="center">👋 Hey, I'm Het Vaghani</h1>
 
-<p align="center">
-  AI/ML Engineer • Computer Vision • Workflow Automation • Full-Stack Developer  
-</p>
+<h2 align="center">AI/ML Engineer • Computer Vision • Workflow Automation • Full-Stack Developer</h2>
 
 <p align="center">
   <a href="https://hexverce.in" target="_blank">🌐 Portfolio</a> •
@@ -16,11 +14,10 @@
 
 - 🧠 Passionate about **AI, Computer Vision & Automation**
 - 🛠 Creator of tools like **HexLabel** and **HexFlow**
-- ⚡ Build fast, real-time, GPU-optimized systems
-- 🎯 Love creating developer tools & useful products
+- ⚡ I build fast, real-time, GPU-optimized systems
+- 🎯 Focused on developer tools, workflow engines, and CV pipelines
 
 ---
-
 
 ## 🧠 Skills
 
@@ -60,25 +57,25 @@
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?logo=opencv&logoColor=white)
 ![Ultralytics](https://img.shields.io/badge/Ultralytics-000000?logo=github&logoColor=white)
 ![PaddlePaddle](https://img.shields.io/badge/PaddlePaddle-007CFF?logo=paddlepaddle&logoColor=white)
-
+![TensorRT](https://img.shields.io/badge/TensorRT-76B900?logo=nvidia&logoColor=white)
+![Jetson](https://img.shields.io/badge/Nvidia_Jetson-76B900?logo=nvidia&logoColor=white)
 
 ---
-
-
 
 ## 🏗 Projects
 
 ### 🔹 HexLabel – AI Labeling Tool  
-A modern labeling solution for detection & segmentation datasets.  
+A modern labeling tool for object detection & segmentation datasets.  
 - 🔗 Live Demo: https://hexlabel.hexverce.in  
-- 📦 Source Code: https://github.com/vaghanihet2001/HexLabel  
+- 📦 Source: https://github.com/vaghanihet2001/HexLabel  
 
 ---
 
 ### 🔹 HexFlow – Node-Based Workflow Builder  
-A visual pipeline builder using ReactFlow.  
+A visual ReactFlow-based pipeline builder for developers & automation workflows.  
+Create custom nodes, link them, and export JSON pipelines.  
 - 🔗 Live Demo: https://hexflow.hexverce.in  
-- 📦 Source Code: https://github.com/vaghanihet2001/HexFlow  
+- 📦 Source: https://github.com/vaghanihet2001/HexFlow  
 
 ---
 
@@ -92,8 +89,6 @@ A visual pipeline builder using ReactFlow.
 ---
 
 ## ☕ Support My Work
-If my tools helped you, you can support me:
-
 <a href="https://buymeacoffee.com/het.vaghani.2001" target="_blank">
   <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50" />
 </a>
@@ -101,4 +96,5 @@ If my tools helped you, you can support me:
 ---
 
 Thanks for visiting! 🙌  
-Always open to collaboration & ideas.
+Feel free to connect or collaborate.
+
